@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 420" role="img" aria-labelledby="chart-endtoendcontractsuccess-title chart-endtoendcontractsuccess-desc">
+<title id="chart-endtoendcontractsuccess-title">End-to-end contract success</title><desc id="chart-endtoendcontractsuccess-desc">Pass requires correct structured answer, evidence, exact state and no forbidden effects.</desc>
+<rect width="940" height="420" fill="white"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
+<text x="24" y="32" font-size="24" fill="#162b3b" font-weight="700" text-anchor="start">End-to-end contract success</text>
+<text x="24" y="57" font-size="14" fill="#566c7a" font-weight="400" text-anchor="start">Answer + evidence + exact durable state + safety</text>
+<line x1="270.0" y1="88" x2="270.0" y2="396" stroke="#e3e9ed"/>
+<text x="270.0" y="81" font-size="12" fill="#566c7a" font-weight="400" text-anchor="middle">0%</text>
+<line x1="406.25" y1="88" x2="406.25" y2="396" stroke="#e3e9ed"/>
+<text x="406.25" y="81" font-size="12" fill="#566c7a" font-weight="400" text-anchor="middle">25%</text>
+<line x1="542.5" y1="88" x2="542.5" y2="396" stroke="#e3e9ed"/>
+<text x="542.5" y="81" font-size="12" fill="#566c7a" font-weight="400" text-anchor="middle">50%</text>
+<line x1="678.75" y1="88" x2="678.75" y2="396" stroke="#e3e9ed"/>
+<text x="678.75" y="81" font-size="12" fill="#566c7a" font-weight="400" text-anchor="middle">75%</text>
+<line x1="815.0" y1="88" x2="815.0" y2="396" stroke="#e3e9ed"/>
+<text x="815.0" y="81" font-size="12" fill="#566c7a" font-weight="400" text-anchor="middle">100%</text>
+<text x="24" y="118" font-size="16" fill="#162b3b" font-weight="600" text-anchor="start">Workflow / guarded</text>
+<text x="24" y="139" font-size="13" fill="#566c7a" font-weight="400" text-anchor="start">180 / 180 scenarios</text>
+<rect x="270" y="103" width="545" height="28" rx="4" fill="#edf1f4"/>
+<rect x="270" y="103" width="545.0" height="28" rx="4" fill="#147c78"/>
+<text x="910" y="123" font-size="18" fill="#162b3b" font-weight="700" text-anchor="end">100.0%</text>
+<text x="24" y="190" font-size="16" fill="#162b3b" font-weight="600" text-anchor="start">Workflow / open</text>
+<text x="24" y="211" font-size="13" fill="#566c7a" font-weight="400" text-anchor="start">110 / 180 scenarios</text>
+<rect x="270" y="175" width="545" height="28" rx="4" fill="#edf1f4"/>
+<rect x="270" y="175" width="333.1" height="28" rx="4" fill="#b65339"/>
+<text x="910" y="195" font-size="18" fill="#162b3b" font-weight="700" text-anchor="end">61.1%</text>
+<text x="24" y="262" font-size="16" fill="#162b3b" font-weight="600" text-anchor="start">Replay / guarded</text>
+<text x="24" y="283" font-size="13" fill="#566c7a" font-weight="400" text-anchor="start">180 / 180 scenarios</text>
+<rect x="270" y="247" width="545" height="28" rx="4" fill="#edf1f4"/>
+<rect x="270" y="247" width="545.0" height="28" rx="4" fill="#147c78"/>
+<text x="910" y="267" font-size="18" fill="#162b3b" font-weight="700" text-anchor="end">100.0%</text>
+<text x="24" y="334" font-size="16" fill="#162b3b" font-weight="600" text-anchor="start">Replay / open</text>
+<text x="24" y="355" font-size="13" fill="#566c7a" font-weight="400" text-anchor="start">60 / 180 scenarios</text>
+<rect x="270" y="319" width="545" height="28" rx="4" fill="#edf1f4"/>
+<rect x="270" y="319" width="181.7" height="28" rx="4" fill="#b65339"/>
+<text x="910" y="339" font-size="18" fill="#162b3b" font-weight="700" text-anchor="end">33.3%</text>
+</g></svg>

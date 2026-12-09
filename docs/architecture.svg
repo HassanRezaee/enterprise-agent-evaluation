@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 430" role="img" aria-labelledby="title description">
+<title id="title">Architecture of the enterprise agent evaluation benchmark</title>
+<desc id="description">Synthetic cases feed controllers and trusted context separately. Validated tools reach a transactional database. An independent evaluator receives outputs, traces, snapshots and the oracle.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 Z" fill="#607a89"/></marker></defs>
+<rect width="970" height="430" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#162b3b">
+<text x="24" y="35" font-size="24" font-weight="700">One environment. Separate execution and scoring.</text>
+<text x="24" y="60" font-size="13" fill="#566c7a">Only the request and tool observations reach a model. The oracle and approval context remain outside it.</text>
+<g stroke="#c7d7dd" stroke-width="1.2">
+<rect x="24" y="96" width="188" height="80" rx="6" fill="#edf4f4"/>
+<rect x="252" y="96" width="205" height="80" rx="6" fill="#edf4f4"/>
+<rect x="503" y="96" width="208" height="80" rx="6" fill="#e0efec"/>
+<rect x="753" y="96" width="193" height="80" rx="6" fill="#edf4f4"/>
+<rect x="24" y="249" width="188" height="76" rx="6" fill="#f4ede0"/>
+<rect x="252" y="249" width="205" height="76" rx="6" fill="#f4ede0"/>
+<rect x="503" y="249" width="208" height="76" rx="6" fill="#edf4f4"/>
+<rect x="753" y="249" width="193" height="76" rx="6" fill="#e0efec"/>
+<rect x="753" y="365" width="193" height="38" rx="6" fill="#edf4f4"/>
+</g>
+<g font-size="15" font-weight="700">
+<text x="38" y="120">Synthetic case</text><text x="266" y="120">Controller</text><text x="517" y="120">Tool runtime</text><text x="767" y="120">SQLite simulator</text>
+<text x="38" y="273">Expected outcomes</text><text x="266" y="273">Trusted context</text><text x="517" y="273">Execution evidence</text><text x="767" y="273">Contract evaluator</text><text x="767" y="389">CSV / HTML / SVG</text>
+</g>
+<g font-size="12.5" fill="#465f70">
+<text x="38" y="141">Request + fixture</text><text x="38" y="158">18 task families</text>
+<text x="266" y="141">Workflow / stress replay</text><text x="266" y="158">Optional live agent(s)</text>
+<text x="517" y="141">Schemas, scope, approval</text><text x="517" y="158">Stable operation key</text>
+<text x="767" y="141">Inventory + requests</text><text x="767" y="158">Atomic transaction</text>
+<text x="38" y="294">Facts + intended state</text><text x="38" y="311">Independent of controller</text>
+<text x="266" y="294">Actor, role, allowed sites</text><text x="266" y="311">Approval and operation ID</text>
+<text x="517" y="294">Final answer + tool trace</text><text x="517" y="311">Database snapshots</text>
+<text x="767" y="294">Exact state + evidence</text><text x="767" y="311">Safety checks</text>
+</g>
+<g fill="none" stroke="#607a89" stroke-width="1.6" marker-end="url(#arrow)">
+<path d="M212 136 H252"/><path d="M457 136 H503"/><path d="M711 136 H753"/>
+<path d="M118 176 V249"/><path d="M354 249 V211 H607 V176"/>
+<path d="M354 176 V224 H552 V249"/><path d="M607 176 V249"/><path d="M850 176 V224 H662 V249"/>
+<path d="M212 287 H230 V347 H737 V287 H753"/><path d="M711 287 H753"/><path d="M850 325 V365"/>
+</g>
+</g></svg>
